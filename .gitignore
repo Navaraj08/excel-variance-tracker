@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local raw data & generated binaries
+data/*.csv
+outputs/*.csv
+outputs/*.xlsx
+~$*.xlsx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
